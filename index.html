@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Travel Wishlist</title>
+  <link rel="stylesheet" href="codealphagallary.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="wishlist-container">
+    <header class="wishlist-header">
+      <h1>Travel Blogs & Vlogs</h1>
+      <p>My Ultimate Travel Wishlist & Bucket List</p>
+    </header>
+
+    <div class="filter-controls">
+      <button class="filter-btn active" data-filter="all">All Destinations</button>
+      <button class="filter-btn" data-filter="beaches">Beaches</button>
+      <button class="filter-btn" data-filter="waterfalls"  data-filter="peaceful">Waterfalls</button>
+      <button class="filter-btn" data-filter="mountains">Mountains</button>
+      <button class="filter-btn" data-filter="cities">Cities</button>
+      <button class="filter-btn" data-filter="towers-bridges">Towers & Bridges</button>
+      <button class="filter-btn" data-filter="historical" data-filter="ethiopia">Historical</button>
+    </div>
+
+    <main class="gallery-grid" id="galleryGrid">
+      
+      <div class="gallery-item" data-category="beaches">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://www.thetravelmagazine.net/wp-content/uploads/Bodu-1170x878.jpg" alt="Maldives">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Maldives Archipelago</h3>
+            <p>Crystal clear overwater bungalows and vibrant coral reefs.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Indian Ocean</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="mountains">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/0b/f0/d3/50.jpg" alt="Swiss Alps">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>The Swiss Alps</h3>
+            <p>Majestic snow-capped peaks and cozy alpine village hideaways.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Switzerland</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="cities">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://media.istockphoto.com/id/1502444888/photo/aerial-view-of-tokyo-cityscape-with-fuji-mountain-in-japan.jpg?s=612x612&w=0&k=20&c=uR79tqwlXspSvmw3mJYXqHgvfN34zVOgPHyEzpeeCCE=" alt="Tokyo">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Tokyo Skyline</h3>
+            <p>A dazzling intersection of ultra-modern neon and ancient shrines.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Japan</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="historical">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://pohcdn.com/sites/default/files/styles/paragraph__hero_banner__hb_image__1880bp/public/hero_banner/fushimi-inari-taisha-shrine-2_optimized.jpg" alt="Kyoto">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Fushimi Inari Shrine</h3>
+            <p>Walking through thousands of vibrant vermilion torii gates.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Kyoto, Japan</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="beaches">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://as2.ftcdn.net/v2/jpg/01/22/36/11/1000_F_122361140_fW0mSqn6J9c3emNjIreI9835YUoHZlC4.jpg" alt="Anse Source d'Argent">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Anse Source d'Argent</h3>
+            <p>Flawless pink sands framed by sculpted granite boulders and shallow turquoise waters.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> La Digue, Seychelles</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="waterfalls">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://onegirlwholeworld.com/wp-content/uploads/2018/12/seljalandsfoss_iceland_IMG_2911.jpg" alt="Seljalandsfoss">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Seljalandsfoss Falls</h3>
+            <p>An otherworldly cascade where you can safely walk entirely behind the roaring veil of water.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> South Coast, Iceland</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="peaceful">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://travel.rakuten.com/contents/sites/contents/files/styles/max_1300x1300/public/2024-06/arashiyama-bamboo-forest_7_0.jpg?itok=MtHIJrev" alt="Arashiyama Bamboo Grove">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Arashiyama Bamboo Grove</h3>
+            <p>A meditative path through towering stalks of bamboo that rustle softly with the wind.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Kyoto, Japan</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="beaches">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://www.travelonline.com/bali/beaches/beach-114814-banner.jpg" alt="Bali">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Bali Coastlines</h3>
+            <p>Serene black sand beaches balanced by lush tropical cliffs.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Indonesia</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="historical">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://res.cloudinary.com/odysseytraveller/image/fetch/f_auto,q_auto,dpr_auto,r_4,w_765,h_1147.5,c_limit/https://cdn.odysseytraveller.com/app/uploads/2018/02/Taj-Mahal-India-iStock-483076881.jpg" alt="Taj Mahal">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>The Taj Mahal</h3>
+            <p>An ivory-white marble mausoleum rich with history and romance.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Agra, India</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="historical">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-s/1a/fa/c9/84/the-rock-hewn-churches.jpg" alt="Lalibela Rock Churches">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Rock-Hewn Churches</h3>
+            <p>Monolithic architectural marvels carved directly out of single volcanic rocks.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Lalibela, Ethiopia</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="historical">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/03/41/b2/photo2jpg.jpg?w=900&h=500&s=1" alt="Fasil Ghebbi Castles">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Fasil Ghebbi Fortress</h3>
+            <p>The magnificent 'Camelot of Africa', documenting royal stone palaces and battlements.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Gondar, Ethiopia</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="waterfalls">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://www.sciencing.com/sciencing/waterfalls-amazon-6577348/fotolia_11807958_XS.jpg" alt="Amazon Rainforest Waterfall">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Amazonian Rainfall Cascades</h3>
+            <p>Immersive deep canopies hiding powerful waterfalls and pristine sensory rainforest paths.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Amazon Basin</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="towers-bridges">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://i.natgeofe.com/k/c41b4f59-181c-4747-ad20-ef69987c8d59/eiffel-tower-night.jpg?wp=1&w=1084.125&h=1627.5" alt="Eiffel Tower">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>The Eiffel Tower</h3>
+            <p>An imposing wrought-iron structural icon soaring elegantly into the metropolitan skyline.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Paris, France</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="towers-bridges">
+        <div class="card-inner">
+          <div class="image-container">
+            <img src="https://gdb.voanews.com/699686b0-5a55-4c72-b7ed-2edecf73b9cd_w1080_h608_b_s.jpg" alt="Golden Gate Bridge">
+            <button class="wishlist-heart-btn" aria-label="Add to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="card-info">
+            <h3>Golden Gate Suspension</h3>
+            <p>Colossal structural engineering spanning open ocean waters amidst morning fog canopies.</p>
+            <div class="card-footer">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> San Francisco, USA</span>
+              <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="codealphagallary.js"></script>
+</body>
+</html>
